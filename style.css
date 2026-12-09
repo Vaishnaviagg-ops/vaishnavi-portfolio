@@ -2336,3 +2336,17 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.
         width: calc(100% - 30px);
     }
 }
+/* REALKEEPER & OPENSTARTUP TITLES */
+
+.experience-section h3 {
+    font-size: 30px !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 600px) {
+    .experience-section h3 {
+        font-size: 24px !important;
+    }
+}
