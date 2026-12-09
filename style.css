@@ -2419,3 +2419,22 @@ a[href*="contact"]:hover {
     transform: translateY(-4px);
     box-shadow: 0 8px 22px rgba(215, 174, 89, 0.25);
 }
+/* EXPLORE MY WORK BUTTON */
+.hero-section a[href*="projects"],
+.hero-section a[href*="services"] {
+    background: linear-gradient(135deg, #ffe29a, #c99a3c) !important;
+    color: #111111 !important;
+    border: 1px solid #d7ae59 !important;
+    padding: 14px 28px !important;
+    border-radius: 8px !important;
+    font-weight: 800 !important;
+}
+
+/* REMOVE BOX FROM CONTACT MENU */
+header nav a[href*="contact"],
+.nav-menu a[href*="contact"] {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}
