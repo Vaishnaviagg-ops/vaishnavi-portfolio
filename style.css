@@ -2018,3 +2018,12 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.
     padding-top: 20px !important;
     margin-top: 0 !important;
 }
+/* Space before Enquiry Form */
+.contact-card {
+    margin-bottom: 70px !important;
+}
+
+.enquiry-section {
+    margin-top: 50px !important;
+    padding-top: 30px !important;
+}
