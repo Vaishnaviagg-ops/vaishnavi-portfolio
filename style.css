@@ -2012,3 +2012,9 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.
 .contact-card {
     margin-top: 18px !important;
 }
+/* Space between Let's Connect and description */
+.contact-heading h1 + p {
+    display: block !important;
+    padding-top: 20px !important;
+    margin-top: 0 !important;
+}
