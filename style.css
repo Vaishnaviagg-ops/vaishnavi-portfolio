@@ -2438,3 +2438,24 @@ header nav a[href*="contact"],
     box-shadow: none !important;
     padding: 0 !important;
 }
+/* RESTORE CONTACT MENU */
+header nav a[href*="contact"],
+.nav-menu a[href*="contact"] {
+    display: inline-flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 8px 12px !important;
+    color: #ffffff !important;
+}
+
+/* EXPLORE MY WORK BUTTON */
+.hero-section a {
+    border: 1px solid #d7ae59 !important;
+    background: linear-gradient(135deg, #ffe29a, #c99a3c) !important;
+    color: #111111 !important;
+    font-weight: 800 !important;
+    border-radius: 8px !important;
+}
