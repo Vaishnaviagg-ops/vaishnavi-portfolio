@@ -2480,3 +2480,25 @@ header nav a[href*="contact"],
     font-weight: 800 !important;
     padding: 14px 28px !important;
 }
+/* EXPLORE MY WORK BUTTON - GOLD THEME */
+
+.hero-section a[href*="services.html"],
+.hero-section a[href*="projects.html"],
+.hero-section a[href="#services"],
+.hero-section a[href="#projects"] {
+    background: linear-gradient(135deg, #ffe29a, #c99a3c) !important;
+    color: #111111 !important;
+    border: 1px solid #d7ae59 !important;
+    border-radius: 8px !important;
+    font-weight: 800 !important;
+    padding: 14px 28px !important;
+    box-shadow: 0 5px 18px rgba(215, 174, 89, 0.18) !important;
+}
+
+.hero-section a[href*="services.html"]:hover,
+.hero-section a[href*="projects.html"]:hover,
+.hero-section a[href="#services"]:hover,
+.hero-section a[href="#projects"]:hover {
+    background: #ffffff !important;
+    color: #111111 !important;
+}
