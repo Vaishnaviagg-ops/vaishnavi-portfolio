@@ -2502,3 +2502,19 @@ header nav a[href*="contact"],
     background: #ffffff !important;
     color: #111111 !important;
 }
+/* HOME PAGE - EXPLORE MY WORK BUTTON */
+
+.hero .hero-actions a.btn-primary[href="#projects"] {
+    background: linear-gradient(135deg, #ffe29a, #c99a3c) !important;
+    color: #111111 !important;
+    border: 1px solid #d7ae59 !important;
+    font-weight: 800 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 5px 18px rgba(215, 174, 89, 0.2) !important;
+}
+
+.hero .hero-actions a.btn-primary[href="#projects"]:hover {
+    background: #ffffff !important;
+    color: #111111 !important;
+    transform: translateY(-4px);
+}
