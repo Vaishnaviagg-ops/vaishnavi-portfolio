@@ -2119,3 +2119,38 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.
     box-sizing: border-box;
     flex-shrink: 0;
 }
+/* DIGITAL SERVICES SECTION WIDTH */
+
+.services-section .services-wide {
+    width: calc(100% - 60px);
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.services-section .services-grid {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.services-section .service-card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+    .services-section .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .services-section .services-wide {
+        width: calc(100% - 30px);
+    }
+
+    .services-section .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
