@@ -2518,20 +2518,18 @@ header nav a[href*="contact"],
     color: #111111 !important;
     transform: translateY(-4px);
 }
-/* REMOVE CONTACT MENU EXTRA BOX */
+/* CONTACT MENU - SAME AS OTHER MENU ITEMS */
 
-header nav a[href="contact.html"],
-header nav a[href*="contact"] {
+header nav a[href*="contact"],
+header nav a[href*="contact"]:hover,
+header nav a[href*="contact"]:focus,
+header nav a[href*="contact"]:active,
+header nav a[href*="contact"]:visited {
     background: transparent !important;
     border: none !important;
-    box-shadow: none !important;
     outline: none !important;
-}
-
-/* KEEP SAME HOVER STYLE AS OTHER MENU LINKS */
-
-header nav a[href*="contact"]:hover {
-    background: transparent !important;
-    border: none !important;
     box-shadow: none !important;
+    text-decoration: none;
+    opacity: 1 !important;
+    visibility: visible !important;
 }
