@@ -2539,3 +2539,181 @@ a[href*="contact"]:hover {
     text-decoration: none;
 }
 
+/* ABOUT PAGE - EDUCATION & SKILLS */
+
+.about-details .education-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.about-details .education-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid rgba(215,174,89,.3);
+    border-radius: 14px;
+    background: rgba(215,174,89,.04);
+}
+
+.about-details .education-card h3 {
+    color: #fff;
+    margin: 5px 0 8px;
+}
+
+.about-details .education-card p {
+    line-height: 1.7;
+}
+
+.about-details .education-icon {
+    color: #ffe29a;
+    font-size: 26px;
+    flex-shrink: 0;
+}
+
+/* SKILLS ORBIT */
+
+.about-skill-orbit {
+    width: 100%;
+    max-width: 460px;
+    aspect-ratio: 1;
+    margin: 30px auto 10px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-skill-orbit .orbit-ring {
+    position: absolute;
+    width: 65%;
+    height: 65%;
+    border: 1px dashed rgba(215,174,89,.55);
+    border-radius: 50%;
+    animation: skillOrbitSpin 25s linear infinite;
+}
+
+.orbit-center {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: linear-gradient(145deg,#242018,#101010);
+    border: 2px solid #d7ae59;
+    box-shadow: 0 0 30px rgba(215,174,89,.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffe29a;
+    z-index: 2;
+}
+
+.orbit-center span {
+    font-size: 25px;
+}
+
+.orbit-center strong {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.about-orbit-item {
+    position: absolute;
+    width: 105px;
+    min-height: 85px;
+    padding: 10px 5px;
+    border: 1px solid rgba(215,174,89,.55);
+    border-radius: 14px;
+    background: #171512;
+    color: #ffe29a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,.3);
+    transition: .3s ease;
+    z-index: 3;
+}
+
+.about-orbit-item:hover {
+    transform: scale(1.1);
+    background: linear-gradient(135deg,#ffe29a,#c99a3c);
+    color: #111;
+}
+
+.about-orbit-item span {
+    font-size: 25px;
+}
+
+.about-orbit-item small {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.orbit-one {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.orbit-two {
+    top: 19%;
+    right: 0;
+}
+
+.orbit-three {
+    bottom: 19%;
+    right: 0;
+}
+
+.orbit-four {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.orbit-five {
+    bottom: 19%;
+    left: 0;
+}
+
+.orbit-six {
+    top: 19%;
+    left: 0;
+}
+
+@keyframes skillOrbitSpin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@media (max-width: 600px) {
+    .about-skill-orbit {
+        max-width: 340px;
+    }
+
+    .about-orbit-item {
+        width: 88px;
+        min-height: 72px;
+        padding: 7px 3px;
+    }
+
+    .about-orbit-item span {
+        font-size: 21px;
+    }
+
+    .about-orbit-item small {
+        font-size: 9px;
+    }
+
+    .orbit-center {
+        width: 105px;
+        height: 105px;
+    }
+}
+
