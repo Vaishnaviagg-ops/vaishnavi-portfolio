@@ -2954,3 +2954,170 @@ a[href*="contact"]:hover {
     }
 }
 
+/* ABOUT PAGE - FULL WIDTH CONTAINERS */
+
+.about-details-new {
+    width: 100% !important;
+    max-width: 1400px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 25px;
+    padding-right: 25px;
+    box-sizing: border-box;
+}
+
+.about-details-new > .about-info-card {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box;
+    padding: 35px !important;
+}
+
+/* SOLAR SYSTEM - ACTUAL ORBIT MOVEMENT */
+
+.solar-skills {
+    max-width: 100% !important;
+    height: 520px !important;
+    overflow: hidden;
+}
+
+.solar-orbit {
+    border-style: solid !important;
+    border-color: rgba(215,174,89,.35) !important;
+}
+
+.solar-orbit-one {
+    width: 300px !important;
+    height: 300px !important;
+    animation: none !important;
+}
+
+.solar-orbit-two {
+    width: 450px !important;
+    height: 450px !important;
+    animation: none !important;
+}
+
+.solar-orbit-three {
+    width: 600px !important;
+    height: 600px !important;
+    animation: none !important;
+}
+
+.solar-skill {
+    left: 50% !important;
+    right: auto !important;
+    top: 50% !important;
+    margin: -42px 0 0 -52px;
+}
+
+/* Each skill travels around its own orbit */
+
+.skill-seo {
+    animation: orbitPathOne 12s linear infinite;
+}
+
+.skill-ads {
+    animation: orbitPathOne 12s linear infinite;
+    animation-delay: -6s;
+}
+
+.skill-social {
+    animation: orbitPathTwo 18s linear infinite;
+}
+
+.skill-web {
+    animation: orbitPathTwo 18s linear infinite;
+    animation-delay: -9s;
+}
+
+.skill-wordpress {
+    animation: orbitPathThree 24s linear infinite;
+}
+
+.skill-content {
+    animation: orbitPathThree 24s linear infinite;
+    animation-delay: -12s;
+}
+
+@keyframes orbitPathOne {
+    from { transform: rotate(0deg) translateX(150px) rotate(0deg); }
+    to { transform: rotate(360deg) translateX(150px) rotate(-360deg); }
+}
+
+@keyframes orbitPathTwo {
+    from { transform: rotate(0deg) translateX(225px) rotate(0deg); }
+    to { transform: rotate(360deg) translateX(225px) rotate(-360deg); }
+}
+
+@keyframes orbitPathThree {
+    from { transform: rotate(0deg) translateX(300px) rotate(0deg); }
+    to { transform: rotate(360deg) translateX(300px) rotate(-360deg); }
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .about-details-new {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .solar-skills {
+        height: 430px !important;
+    }
+
+    .solar-orbit-three {
+        width: 390px !important;
+        height: 390px !important;
+    }
+
+    .skill-wordpress,
+    .skill-content {
+        animation-name: orbitPathTwo;
+        animation-duration: 18s;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .about-details-new > .about-info-card {
+        padding: 20px !important;
+    }
+
+    .solar-skills {
+        height: 330px !important;
+    }
+
+    .solar-orbit-one {
+        width: 130px !important;
+        height: 130px !important;
+    }
+
+    .solar-orbit-two {
+        width: 220px !important;
+        height: 220px !important;
+    }
+
+    .solar-orbit-three {
+        width: 300px !important;
+        height: 300px !important;
+    }
+
+    @keyframes orbitPathOne {
+        from { transform: rotate(0deg) translateX(65px) rotate(0deg); }
+        to { transform: rotate(360deg) translateX(65px) rotate(-360deg); }
+    }
+
+    @keyframes orbitPathTwo {
+        from { transform: rotate(0deg) translateX(110px) rotate(0deg); }
+        to { transform: rotate(360deg) translateX(110px) rotate(-360deg); }
+    }
+
+    @keyframes orbitPathThree {
+        from { transform: rotate(0deg) translateX(150px) rotate(0deg); }
+        to { transform: rotate(360deg) translateX(150px) rotate(-360deg); }
+    }
+}
+
