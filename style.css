@@ -1465,6 +1465,7 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.
     background: linear-gradient(135deg, #c9a24c, #f3d58a);
     color: #111;
 }
+}
 
 /* Mobile menu spacing */
 @media (max-width: 768px) {
