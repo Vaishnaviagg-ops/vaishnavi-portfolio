@@ -2717,3 +2717,240 @@ a[href*="contact"]:hover {
     }
 }
 
+/* ABOUT PAGE - NEW HORIZONTAL LAYOUT */
+
+.about-details-new {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.about-details-new .about-info-card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* SOLAR SYSTEM SKILLS */
+
+.solar-skills {
+    width: 100%;
+    max-width: 850px;
+    height: 390px;
+    margin: 15px auto 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.solar-center {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: linear-gradient(145deg,#292116,#101010);
+    border: 2px solid #d7ae59;
+    box-shadow: 0 0 35px rgba(215,174,89,.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffe29a;
+    z-index: 5;
+}
+
+.solar-center span {
+    font-size: 28px;
+}
+
+.solar-center strong {
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.solar-orbit {
+    position: absolute;
+    border: 1px dashed rgba(215,174,89,.35);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.solar-orbit-one {
+    width: 270px;
+    height: 180px;
+    animation: solarMoveOne 9s ease-in-out infinite alternate;
+}
+
+.solar-orbit-two {
+    width: 510px;
+    height: 270px;
+    animation: solarMoveTwo 12s ease-in-out infinite alternate;
+}
+
+.solar-orbit-three {
+    width: 760px;
+    height: 350px;
+    animation: solarMoveThree 15s ease-in-out infinite alternate;
+}
+
+.solar-skill {
+    position: absolute;
+    width: 105px;
+    min-height: 82px;
+    border: 1px solid #c9a24c;
+    border-radius: 14px;
+    background: #171512;
+    color: #ffe29a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.35);
+    pointer-events: auto;
+    transition: .3s ease;
+}
+
+.solar-skill:hover {
+    background: linear-gradient(135deg,#ffe29a,#c99a3c);
+    color: #111;
+    transform: scale(1.1);
+}
+
+.solar-skill span {
+    font-size: 25px;
+}
+
+.solar-skill small {
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.skill-seo,
+.skill-social,
+.skill-wordpress {
+    left: -50px;
+}
+
+.skill-ads,
+.skill-web,
+.skill-content {
+    right: -50px;
+}
+
+@keyframes solarMoveOne {
+    from { transform: rotate(-12deg) scale(.96); }
+    to { transform: rotate(12deg) scale(1.04); }
+}
+
+@keyframes solarMoveTwo {
+    from { transform: rotate(8deg) scale(.98); }
+    to { transform: rotate(-8deg) scale(1.02); }
+}
+
+@keyframes solarMoveThree {
+    from { transform: rotate(-5deg) scale(.97); }
+    to { transform: rotate(5deg) scale(1.03); }
+}
+
+/* EDUCATION HORIZONTAL CARDS */
+
+.education-horizontal-container .education-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.education-horizontal-container .education-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 22px;
+    min-height: 250px;
+    box-sizing: border-box;
+    border: 1px solid rgba(215,174,89,.35);
+    border-radius: 15px;
+    background: rgba(215,174,89,.04);
+}
+
+.education-horizontal-container .education-icon {
+    font-size: 28px;
+    color: #ffe29a;
+}
+
+.education-horizontal-container .education-card h3 {
+    color: #fff;
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.education-horizontal-container .education-card p {
+    line-height: 1.7;
+}
+
+@media (max-width: 850px) {
+    .education-horizontal-container .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .solar-orbit-three {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .solar-skills {
+        height: 310px;
+    }
+
+    .solar-orbit-one {
+        width: 190px;
+        height: 145px;
+    }
+
+    .solar-orbit-two {
+        width: 290px;
+        height: 220px;
+    }
+
+    .solar-orbit-three {
+        width: 100%;
+        height: 290px;
+    }
+
+    .solar-skill {
+        width: 82px;
+        min-height: 68px;
+    }
+
+    .solar-skill span {
+        font-size: 20px;
+    }
+
+    .solar-skill small {
+        font-size: 9px;
+    }
+
+    .skill-seo,
+    .skill-social,
+    .skill-wordpress {
+        left: -35px;
+    }
+
+    .skill-ads,
+    .skill-web,
+    .skill-content {
+        right: -35px;
+    }
+
+    .solar-center {
+        width: 95px;
+        height: 95px;
+    }
+}
+
