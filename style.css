@@ -2497,3 +2497,45 @@ a[href*="contact"]:hover {
     transform: translateY(-4px);
 }
 
+/* CONTACT INFO ICONS - BLACK & GOLD */
+
+.contact-info-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.contact-info-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(215, 174, 89, 0.10);
+    border: 1px solid #c9a24c;
+    border-radius: 14px;
+    color: #ffe29a;
+    font-size: 30px;
+    transition: 0.3s ease;
+}
+
+.contact-info-item:hover .contact-info-icon {
+    background: linear-gradient(135deg, #ffe29a, #c99a3c);
+    color: #111;
+    transform: translateY(-3px);
+}
+
+.contact-info-item h3 {
+    color: #ffffff;
+    margin: 0 0 6px;
+}
+
+.contact-info-item a,
+.contact-info-item p {
+    color: #c9a24c;
+    margin: 0;
+    text-decoration: none;
+}
+
