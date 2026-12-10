@@ -2495,9 +2495,3 @@ a[href*="contact"]:hover {
     border-radius: 0 !important;
 }
 
-/* CONTACT MENU HOVER - SAME AS OTHER LINKS */
-.nav-links a[href="contact.html"]:hover {
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-}
