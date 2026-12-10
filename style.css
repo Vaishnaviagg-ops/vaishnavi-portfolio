@@ -2486,12 +2486,4 @@ a[href*="contact"]:hover {
     color: #111111 !important;
     transform: translateY(-4px);
 }
-/* CONTACT MENU - REMOVE EXTRA BOX */
-.nav-links a[href="contact.html"] {
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    outline: none !important;
-    border-radius: 0 !important;
-}
 
