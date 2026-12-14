@@ -3227,6 +3227,6 @@ a[href*="contact"]:hover {
 /* SERVICES BOX GAP FIX */
 
 .services-section .services-grid {
-    column-gap: 25px !important;
-    row-gap: 25px !important;
+    column-gap: 30px !important;
+    row-gap: 27px !important;
 }
