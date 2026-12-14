@@ -3357,3 +3357,66 @@ a[href*="contact"]:hover {
         0 0 25px rgba(215,174,89,.12),
         inset 0 0 12px rgba(215,174,89,.08) !important;
 }
+
+/* SKILLS SECTION BACKGROUND */
+
+.skills-orbit-container {
+    background: #171719 !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 25px 0 !important;
+}
+
+/* SKILLS BOXES */
+
+.solar-skill {
+    background: linear-gradient(145deg, #1b1b1b, #101010) !important;
+    border: 1px solid rgba(215,174,89,.5) !important;
+    box-shadow: 0 0 12px rgba(215,174,89,.12) !important;
+    border-radius: 16px !important;
+}
+
+/* SKILLS ICON CIRCLE */
+
+.solar-skill span {
+    width: 65px !important;
+    height: 65px !important;
+    display: inline-flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    border-radius: 50% !important;
+    background: radial-gradient(circle, #382b12, #17130c) !important;
+    border: 1px solid #d7ae59 !important;
+    color: #ffe29a !important;
+    font-size: 36px !important;
+    text-shadow: 0 0 8px #d7ae59, 0 0 18px rgba(215,174,89,.7) !important;
+    box-shadow: 0 0 12px rgba(215,174,89,.35) !important;
+    margin-bottom: 12px !important;
+}
+
+/* SKILLS TEXT */
+
+.solar-skill small {
+    color: #e8c77f !important;
+}
+
+/* EDUCATION ICON GLOW AND SHINE */
+
+.education-icon {
+    color: #1b1408 !important;
+    box-shadow: 0 0 10px rgba(215,174,89,.4),
+                0 0 20px rgba(215,174,89,.2) !important;
+    animation: educationGlow 2.5s ease-in-out infinite alternate !important;
+}
+
+@keyframes educationGlow {
+    from {
+        box-shadow: 0 0 6px rgba(215,174,89,.3);
+        filter: brightness(1);
+    }
+    to {
+        box-shadow: 0 0 15px rgba(215,174,89,.7),
+                    0 0 28px rgba(215,174,89,.3);
+        filter: brightness(1.2);
+    }
+}
