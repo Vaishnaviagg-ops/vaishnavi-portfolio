@@ -3144,3 +3144,57 @@ a[href*="contact"]:hover {
     }
 }
 
+/* SERVICES CARDS - SAME FORMAT AS SKILLS CARDS */
+
+.services-section .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+}
+
+.services-section .service-card {
+    min-height: 210px;
+    padding: 24px;
+    box-sizing: border-box;
+    border: 1px solid rgba(215, 174, 89, 0.4);
+    border-radius: 16px;
+    background: linear-gradient(145deg, #191919, #0d0d0d);
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.services-section .service-card:hover {
+    transform: translateY(-5px);
+    border-color: #d7ae59;
+    box-shadow: 0 8px 24px rgba(215, 174, 89, 0.12);
+}
+
+.services-section .service-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+    min-height: 55px;
+    margin-bottom: 14px;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.services-section .service-card h3 {
+    font-size: 19px;
+    margin: 10px 0;
+}
+
+.services-section .service-card p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .services-section .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
