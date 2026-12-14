@@ -3317,3 +3317,43 @@ a[href*="contact"]:hover {
         grid-template-columns: 1fr !important;
     }
 }
+
+/* SKILLS - BLACK AND GOLD GLOW DESIGN */
+
+.skills-orbit-container {
+    background: #171719 !important;
+    border: 1px solid rgba(215,174,89,.18) !important;
+    box-shadow: 0 0 20px rgba(215,174,89,.06) !important;
+}
+
+.solar-skill {
+    background: linear-gradient(145deg, #1c1b18, #121212) !important;
+    border: 1px solid rgba(215,174,89,.45) !important;
+    border-radius: 16px !important;
+    box-shadow:
+        0 0 10px rgba(215,174,89,.10),
+        inset 0 0 12px rgba(215,174,89,.04) !important;
+    color: #e5bd70 !important;
+    transition: border-color .3s ease, box-shadow .3s ease !important;
+}
+
+.solar-skill span {
+    display: inline-block;
+    color: #f2c76e !important;
+    font-size: 30px !important;
+    text-shadow: 0 0 7px rgba(215,174,89,.65),
+                 0 0 15px rgba(215,174,89,.25) !important;
+}
+
+.solar-skill small {
+    color: #e5bd70 !important;
+    text-shadow: 0 0 5px rgba(215,174,89,.2) !important;
+}
+
+.solar-skill:hover {
+    border-color: #e5bd70 !important;
+    box-shadow:
+        0 0 12px rgba(215,174,89,.28),
+        0 0 25px rgba(215,174,89,.12),
+        inset 0 0 12px rgba(215,174,89,.08) !important;
+}
