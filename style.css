@@ -3123,3 +3123,25 @@ a[href*="contact"]:hover {
     }
 }
 
+/* FULL WIDTH SERVICES SECTION */
+.services-section {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    background: #171719 !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.services-section .services-wide {
+    width: calc(100% - 40px) !important;
+    max-width: 1500px !important;
+    margin: 0 auto !important;
+}
+
+@media (max-width: 600px) {
+    .services-section .services-wide {
+        width: calc(100% - 24px) !important;
+    }
+}
+
