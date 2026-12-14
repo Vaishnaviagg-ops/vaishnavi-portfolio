@@ -3201,7 +3201,7 @@ a[href*="contact"]:hover {
 /* SERVICES BOX WIDTH FIX */
 
 .services-section .services-grid {
-    grid-template-columns: repeat(3, minmax(0, 330px));
+    grid-template-columns: repeat(3, minmax(0, 340px));
     justify-content: center;
     gap: 18px;
 }
