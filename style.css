@@ -2041,14 +2041,16 @@ a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.
 /* DIGITAL SERVICES DESIGN */
 
 .services-section .services-wide {
-    width: min(1280px, calc(100% - 48px));
-    max-width: 1280px;
+    width: min(1450px, calc(100% - 30px));
+    max-width: 1450px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .services-section .services-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    gap: 20px;
     width: 100%;
 }
 
