@@ -3230,3 +3230,90 @@ a[href*="contact"]:hover {
     column-gap: 40px !important;
     row-gap: 27px !important;
 }
+
+/* ABOUT ME AND EDUCATION - REMOVE OUTER BLACK BOX */
+
+.about-hero,
+.education-horizontal-container {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* SKILLS - KEEP BLACK BACKGROUND */
+
+.skills-orbit-container {
+    background: #151515 !important;
+    border: 1px solid rgba(215,174,89,.22) !important;
+}
+
+/* REMOVE SKILLS ORBIT ANIMATION AND MAKE NORMAL BOXES */
+
+.solar-skills {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 25px auto 0 !important;
+    overflow: visible !important;
+}
+
+.solar-center {
+    display: none !important;
+}
+
+.solar-orbit {
+    display: contents !important;
+    animation: none !important;
+    border: none !important;
+}
+
+.solar-skill {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    margin: 0 !important;
+    width: 100% !important;
+    min-height: 150px !important;
+    padding: 20px !important;
+    box-sizing: border-box !important;
+    border: 1px solid rgba(215,174,89,.4) !important;
+    border-radius: 16px !important;
+    background: #191919 !important;
+    color: #ffe29a !important;
+    animation: none !important;
+    transform: none !important;
+    box-shadow: none !important;
+    transition: none !important;
+}
+
+.solar-skill span {
+    font-size: 30px !important;
+}
+
+.solar-skill small {
+    font-size: 14px !important;
+}
+
+/* REMOVE SKILLS HOVER ANIMATION */
+
+.solar-skill:hover {
+    transform: none !important;
+    background: #191919 !important;
+    color: #ffe29a !important;
+}
+
+@media (max-width: 900px) {
+    .solar-skills {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .solar-skills {
+        grid-template-columns: 1fr !important;
+    }
+}
