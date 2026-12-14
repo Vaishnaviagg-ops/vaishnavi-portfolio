@@ -3203,7 +3203,7 @@ a[href*="contact"]:hover {
 .services-section .services-grid {
     grid-template-columns: repeat(3, minmax(0, 340px));
     justify-content: center;
-    gap: 25px;
+    gap: 30px;
 }
 
 .services-section .service-card {
