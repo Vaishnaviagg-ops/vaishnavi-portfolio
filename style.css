@@ -3447,3 +3447,43 @@ a[href*="contact"]:hover {
         0 0 25px rgba(215,174,89,.8),
         0 0 40px rgba(215,174,89,.4) !important;
 }
+
+/* SKILLS FULL SECTION BACKGROUND */
+
+.skills-section {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    background: #171719 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.skills-orbit-container {
+    width: 100% !important;
+    max-width: 1500px !important;
+    margin: 0 auto !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* EDUCATION ICON CLICK GLOW */
+
+.education-icon {
+    cursor: pointer !important;
+    transition: transform .2s ease, filter .2s ease, box-shadow .2s ease !important;
+}
+
+.education-icon:active {
+    transform: scale(1.08) !important;
+    filter: brightness(1.5) !important;
+    box-shadow:
+        0 0 12px #d7ae59,
+        0 0 25px rgba(215,174,89,.8),
+        0 0 40px rgba(215,174,89,.4) !important;
+}
